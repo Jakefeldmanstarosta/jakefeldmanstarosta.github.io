@@ -171,7 +171,10 @@ a:hover {
 
 /*selected work (home)*/
 .work h3 {
-  margin-bottom: 0.5rem;
+  margin: 0 0 0.5rem 0;
+  font-size: 0.85rem;
+  font-weight: normal;
+  color: #9c9c9c;
 }
 
 .work-group {
@@ -242,6 +245,7 @@ a:hover {
   }
 }
 
-span.work-name {
-  color: #929292;
+.work-name,
+a.work-name {
+  color: #222;
 }
