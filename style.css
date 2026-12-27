@@ -167,3 +167,81 @@ a:hover {
   margin-left: 0.4rem;
   font-size: 0.8em;
 }
+
+
+/*selected work (home)*/
+.work h3 {
+  margin-bottom: 0.5rem;
+}
+
+.work-group {
+  border-top: 1px solid #ddd;
+  padding: 0.75rem 0;
+}
+
+.work-group-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.25rem;
+}
+
+.work-group-title {
+  font-size: 0.85rem;
+  color: #9c9c9c;
+}
+
+.view-all {
+  font-size: 0.85rem;
+}
+
+.work-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.work-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 1rem;
+  padding: 0.3rem 0;
+}
+
+.work-name {
+  flex: 1;
+  min-width: 0;
+}
+
+.work-year {
+  margin-left: auto;
+  font-size: 0.85rem;
+  color: #b0b0b0;
+  white-space: nowrap;
+}
+
+.work-desc {
+  flex-basis: 100%;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.project-name .work-year {
+  float: right;
+}
+
+.project-thumb-empty {
+  width: 120px;
+  height: 0;
+}
+
+@media (max-width: 500px) {
+  .project-thumb-empty {
+    width: 80px;
+  }
+}
+
+span.work-name {
+  color: #929292;
+}
