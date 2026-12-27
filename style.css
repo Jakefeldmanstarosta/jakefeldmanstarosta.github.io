@@ -89,11 +89,28 @@ a:hover {
   margin-bottom: 1.5rem;
 }
 
-.project-img {
+.project-thumb {
   flex: 0 0 120px;
+  display: block;
+}
+
+.project-img {
+  display: block;
   width: 120px;
   height: 120px;
   object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-sizing: border-box;
+}
+
+.project-title {
+  color: #929292;
+}
+
+.link-dest {
+  font-size: 0.85rem;
+  color: #b0b0b0;
 }
 
 .project-text {
@@ -112,8 +129,11 @@ a:hover {
 }
 
 @media (max-width: 500px) {
-  .project-img {
+  .project-thumb {
     flex-basis: 80px;
+  }
+
+  .project-img {
     width: 80px;
     height: 80px;
   }
