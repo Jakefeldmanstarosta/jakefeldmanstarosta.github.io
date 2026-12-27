@@ -83,29 +83,22 @@ a:hover {
 }
 
 .project-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
   margin-bottom: 1.5rem;
 }
 
-.project-name {
-  position: relative;
-  display: inline-block;
-}
-
-.project-hover-img {
-  position: absolute;
-  left: calc(100% + 0.75rem);
-  top: 0;
-  width: 300px;
-  height: 300px;
+.project-img {
+  flex: 0 0 120px;
+  width: 120px;
+  height: 120px;
   object-fit: cover;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.15s ease;
-  z-index: 10;
 }
 
-.project-name:hover .project-hover-img {
-  opacity: 1;
+.project-text {
+  flex: 1;
+  min-width: 0;
 }
 
 .project-item ul {
@@ -116,6 +109,14 @@ a:hover {
 .project-item li {
   font-size: 0.95rem;
   color: #555;
+}
+
+@media (max-width: 500px) {
+  .project-img {
+    flex-basis: 80px;
+    width: 80px;
+    height: 80px;
+  }
 }
 
 /*back to home link*/
