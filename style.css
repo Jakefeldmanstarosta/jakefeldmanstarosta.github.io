@@ -249,11 +249,3 @@ a:hover {
 a.work-name {
   color: #222;
 }
-
-/*outside-link arrow (home page)*/
-.work-list a[href^="http"]::after {
-  content: "\2197";
-  margin-left: 0.15em;
-  font-size: 0.8em;
-  color: #929292;
-}
