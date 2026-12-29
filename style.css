@@ -109,7 +109,7 @@ a:hover {
 }
 
 .link-dest {
-  font-size: 0.85rem;
+  font-size: 1rem;
   color: #b0b0b0;
 }
 
@@ -124,7 +124,7 @@ a:hover {
 }
 
 .project-item li {
-  font-size: 0.95rem;
+  font-size: 1rem;
   color: #222;
 }
 
@@ -143,7 +143,7 @@ a:hover {
 .back-home {
   display: inline-block;
   margin-bottom: 1rem;
-  font-size: 0.85rem;
+  font-size: 1rem;
   color: #929292;
 }
 
@@ -172,7 +172,7 @@ a:hover {
 /*selected work (home)*/
 .work h3 {
   margin: 0 0 0.5rem 0;
-  font-size: 0.85rem;
+  font-size: 1rem;
   font-weight: normal;
   color: #9c9c9c;
 }
@@ -190,12 +190,12 @@ a:hover {
 }
 
 .work-group-title {
-  font-size: 0.85rem;
+  font-size: 1rem;
   color: #9c9c9c;
 }
 
 .view-all {
-  font-size: 0.85rem;
+  font-size: 1rem;
 }
 
 .work-list {
@@ -219,14 +219,14 @@ a:hover {
 
 .work-year {
   margin-left: auto;
-  font-size: 0.85rem;
+  font-size: 1rem;
   color: #b0b0b0;
   white-space: nowrap;
 }
 
 .work-desc {
   flex-basis: 100%;
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: #888;
 }
 
